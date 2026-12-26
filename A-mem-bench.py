@@ -62,7 +62,7 @@ def main():
     print('\n--- evolution ---', flush=True)
     ms.evo_cnt = ms.evo_threshold - 1
     ms.add_note(content='新记忆：用户喜欢用 ego-lite 浏览器自动化任务。', tags=['benchmark'], category='test')
-    print(f'  evo_cnt={ms.evo_cnt}, history={len(ms.evolution_history)}', flush=True)
+    print(f'  evo_cnt={ms.evo_cnt}, evo_threshold={ms.evo_threshold}', flush=True)
 
 if __name__ == '__main__':
     main()
